@@ -1,0 +1,27 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_*
+*api*.txt
+*key*.txt
+
+# runtime data, logs, trading records
+data/
+*.db
+*.db-*
+*.log
+*.jsonl
+research_agent/
+deploy/
+config.backup*
+*.diff
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
